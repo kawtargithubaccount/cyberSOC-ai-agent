@@ -1,0 +1,20 @@
+
+# Large datasets
+Data/Rows/MachineLearningCSV.zip
+
+# Trained machine learning models
+models/*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Virtual environments
+venv/
+.venv/

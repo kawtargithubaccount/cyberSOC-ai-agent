@@ -1,0 +1,81 @@
+File,Column,Value
+Wednesday-workingHours.pcap_ISCX,Bwd PSH Flags,0
+Wednesday-workingHours.pcap_ISCX,Fwd URG Flags,0
+Wednesday-workingHours.pcap_ISCX,Bwd URG Flags,0
+Wednesday-workingHours.pcap_ISCX,CWE Flag Count,0
+Wednesday-workingHours.pcap_ISCX,Fwd Avg Bytes/Bulk,0
+Wednesday-workingHours.pcap_ISCX,Fwd Avg Packets/Bulk,0
+Wednesday-workingHours.pcap_ISCX,Fwd Avg Bulk Rate,0
+Wednesday-workingHours.pcap_ISCX,Bwd Avg Bytes/Bulk,0
+Wednesday-workingHours.pcap_ISCX,Bwd Avg Packets/Bulk,0
+Wednesday-workingHours.pcap_ISCX,Bwd Avg Bulk Rate,0
+Tuesday-WorkingHours.pcap_ISCX,Bwd PSH Flags,0
+Tuesday-WorkingHours.pcap_ISCX,Fwd URG Flags,0
+Tuesday-WorkingHours.pcap_ISCX,Bwd URG Flags,0
+Tuesday-WorkingHours.pcap_ISCX,CWE Flag Count,0
+Tuesday-WorkingHours.pcap_ISCX,Fwd Avg Bytes/Bulk,0
+Tuesday-WorkingHours.pcap_ISCX,Fwd Avg Packets/Bulk,0
+Tuesday-WorkingHours.pcap_ISCX,Fwd Avg Bulk Rate,0
+Tuesday-WorkingHours.pcap_ISCX,Bwd Avg Bytes/Bulk,0
+Tuesday-WorkingHours.pcap_ISCX,Bwd Avg Packets/Bulk,0
+Tuesday-WorkingHours.pcap_ISCX,Bwd Avg Bulk Rate,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Bwd PSH Flags,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Fwd URG Flags,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Bwd URG Flags,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,CWE Flag Count,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Fwd Avg Bytes/Bulk,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Fwd Avg Packets/Bulk,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Fwd Avg Bulk Rate,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Bwd Avg Bytes/Bulk,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Bwd Avg Packets/Bulk,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Bwd Avg Bulk Rate,0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Bwd PSH Flags,0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Bwd URG Flags,0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Fwd Avg Bytes/Bulk,0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Fwd Avg Packets/Bulk,0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Fwd Avg Bulk Rate,0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Bwd Avg Bytes/Bulk,0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Bwd Avg Packets/Bulk,0
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Bwd Avg Bulk Rate,0
+Monday-WorkingHours.pcap_ISCX,Bwd PSH Flags,0
+Monday-WorkingHours.pcap_ISCX,Fwd URG Flags,0
+Monday-WorkingHours.pcap_ISCX,Bwd URG Flags,0
+Monday-WorkingHours.pcap_ISCX,CWE Flag Count,0
+Monday-WorkingHours.pcap_ISCX,Fwd Avg Bytes/Bulk,0
+Monday-WorkingHours.pcap_ISCX,Fwd Avg Packets/Bulk,0
+Monday-WorkingHours.pcap_ISCX,Fwd Avg Bulk Rate,0
+Monday-WorkingHours.pcap_ISCX,Bwd Avg Bytes/Bulk,0
+Monday-WorkingHours.pcap_ISCX,Bwd Avg Packets/Bulk,0
+Monday-WorkingHours.pcap_ISCX,Bwd Avg Bulk Rate,0
+Monday-WorkingHours.pcap_ISCX,Label,BENIGN
+Monday-WorkingHours.pcap_ISCX,target,0
+Friday-WorkingHours-Morning.pcap_ISCX,Bwd PSH Flags,0
+Friday-WorkingHours-Morning.pcap_ISCX,Fwd URG Flags,0
+Friday-WorkingHours-Morning.pcap_ISCX,Bwd URG Flags,0
+Friday-WorkingHours-Morning.pcap_ISCX,CWE Flag Count,0
+Friday-WorkingHours-Morning.pcap_ISCX,Fwd Avg Bytes/Bulk,0
+Friday-WorkingHours-Morning.pcap_ISCX,Fwd Avg Packets/Bulk,0
+Friday-WorkingHours-Morning.pcap_ISCX,Fwd Avg Bulk Rate,0
+Friday-WorkingHours-Morning.pcap_ISCX,Bwd Avg Bytes/Bulk,0
+Friday-WorkingHours-Morning.pcap_ISCX,Bwd Avg Packets/Bulk,0
+Friday-WorkingHours-Morning.pcap_ISCX,Bwd Avg Bulk Rate,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Bwd PSH Flags,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Fwd URG Flags,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Bwd URG Flags,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,CWE Flag Count,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Fwd Avg Bytes/Bulk,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Fwd Avg Packets/Bulk,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Fwd Avg Bulk Rate,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Bwd Avg Bytes/Bulk,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Bwd Avg Packets/Bulk,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Bwd Avg Bulk Rate,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Bwd PSH Flags,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Fwd URG Flags,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Bwd URG Flags,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,CWE Flag Count,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Fwd Avg Bytes/Bulk,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Fwd Avg Packets/Bulk,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Fwd Avg Bulk Rate,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Bwd Avg Bytes/Bulk,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Bwd Avg Packets/Bulk,0
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Bwd Avg Bulk Rate,0

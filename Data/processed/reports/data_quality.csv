@@ -1,0 +1,17 @@
+File,Column,Missing_Count,Infinity_Count
+Wednesday-workingHours.pcap_ISCX,Flow Bytes/s,1297,289
+Wednesday-workingHours.pcap_ISCX,Flow Packets/s,1297,1297
+Tuesday-WorkingHours.pcap_ISCX,Flow Bytes/s,264,63
+Tuesday-WorkingHours.pcap_ISCX,Flow Packets/s,264,264
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Flow Bytes/s,135,115
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX,Flow Packets/s,135,135
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Flow Bytes/s,207,189
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX,Flow Packets/s,207,207
+Monday-WorkingHours.pcap_ISCX,Flow Bytes/s,437,373
+Monday-WorkingHours.pcap_ISCX,Flow Packets/s,437,437
+Friday-WorkingHours-Morning.pcap_ISCX,Flow Bytes/s,122,94
+Friday-WorkingHours-Morning.pcap_ISCX,Flow Packets/s,122,122
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Flow Bytes/s,371,356
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX,Flow Packets/s,371,371
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Flow Bytes/s,34,30
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX,Flow Packets/s,34,34
